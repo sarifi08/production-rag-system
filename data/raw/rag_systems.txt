@@ -1,0 +1,26 @@
+
+    Retrieval-Augmented Generation (RAG) Systems
+    
+    RAG is a technique that combines the power of large language models with the ability 
+    to retrieve relevant information from external knowledge sources. This approach addresses 
+    some key limitations of pure language models:
+    
+    1. Hallucination: LLMs can generate plausible-sounding but incorrect information. 
+       RAG grounds responses in retrieved factual content.
+    
+    2. Knowledge Cutoff: LLMs are limited to their training data. RAG allows access to 
+       up-to-date information.
+    
+    3. Domain Specificity: RAG enables specialization by retrieving from domain-specific 
+       knowledge bases.
+    
+    Architecture:
+    - Document Ingestion: Processing and chunking documents
+    - Embedding: Converting text to vector representations
+    - Vector Storage: Storing embeddings in a vector database
+    - Retrieval: Finding relevant documents for queries
+    - Generation: Using retrieved context to generate answers
+    
+    RAG systems are particularly valuable for enterprise applications where accurate, 
+    verifiable information is critical.
+    

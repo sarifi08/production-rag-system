@@ -1,0 +1,23 @@
+
+    Vector Databases for AI Applications
+    
+    Vector databases are specialized databases designed to store and query high-dimensional 
+    vector embeddings efficiently. They are essential for modern AI applications, especially 
+    those involving semantic search and RAG systems.
+    
+    Popular Vector Databases:
+    - Qdrant: Open-source vector similarity search engine with an API-first approach
+    - Pinecone: Fully managed vector database service
+    - Weaviate: Open-source vector search engine with built-in vectorization
+    - Milvus: Open-source vector database built for scalability
+    
+    Key Features:
+    - Similarity Search: Finding vectors similar to a query vector using metrics like 
+      cosine similarity, dot product, or Euclidean distance
+    - Filtering: Combining vector search with metadata filtering
+    - Scalability: Handling billions of vectors with low latency
+    - Real-time Updates: Adding, updating, and deleting vectors on the fly
+    
+    Vector databases use algorithms like HNSW (Hierarchical Navigable Small World) and 
+    IVF (Inverted File Index) to enable fast approximate nearest neighbor search.
+    
